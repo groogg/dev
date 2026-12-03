@@ -61,7 +61,7 @@ macos_prefs() {
 
     # Add apps
     local apps=(
-        "/Applications/Brave Browser.app"
+        "/Applications/Ardia.app"
         "/Applications/Visual Studio Code.app"
         "/Applications/Ghostty.app"
         "/Applications/Bitwarden.app"
