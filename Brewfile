@@ -36,7 +36,7 @@ cask 'secretive' # ~/.ssh/config points at its agent
 cask 'flux-app'
 cask 'slack'
 cask 'spotify'
-cask 'brave-browser'
+cask 'ardia'
 cask 'lookaway'
 cask 'bitwarden'
 cask 'rectangle'
