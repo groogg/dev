@@ -62,6 +62,7 @@ macos_prefs() {
     # Add apps
     local apps=(
         "/Applications/Ardia.app"
+        "/Applications/Claude.app"
         "/Applications/Visual Studio Code.app"
         "/Applications/Ghostty.app"
         "/Applications/Bitwarden.app"
