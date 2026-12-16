@@ -28,7 +28,7 @@ brew 'docker-compose' # `podman compose` runs this
 # cloud and infrastructure
 brew 'opentofu'
 brew 'awscli'
-brew 'azure-cli'
+cask 'azure-cli'
 cask 'gcloud-cli'
 
 # agentic
