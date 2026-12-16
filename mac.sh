@@ -63,10 +63,8 @@ macos_prefs() {
     local apps=(
         "/Applications/Ardia.app"
         "/Applications/Claude.app"
-        "/Applications/Visual Studio Code.app"
-        "/Applications/Ghostty.app"
-        "/Applications/Bitwarden.app"
         "/Applications/Slack.app"
+        "/Applications/Bitwarden.app"
         "/System/Applications/Messages.app"
         "/Applications/Spotify.app"
     )
